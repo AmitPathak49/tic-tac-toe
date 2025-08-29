@@ -1,0 +1,15 @@
+import './App.css'
+import TicTacToe from './Components/TicTacToe/TicTacToe'
+
+
+function App() {
+  const [count, setCount] = useState(0)
+
+  return (
+    <>
+      <h1>Tic-Tac-Toe</h1>
+    </>
+  )
+}
+
+export default App

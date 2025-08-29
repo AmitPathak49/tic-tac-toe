@@ -1,0 +1,126 @@
+/* TicTacToe.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+  color: #fff;
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.title span {
+  color: #ffd369;
+}
+
+.board {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+}
+
+.row1, .row2, .row3 {
+  display: flex;
+  gap: 10px;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  background: #fff;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.box:hover {
+  background: #f0f0f0;
+  transform: scale(1.05);
+}
+
+.box img {
+  width: 60%;
+  height: 60%;
+  object-fit: contain;
+}
+
+.reset {
+  margin-top: 25px;
+  padding: 12px 30px;
+  background: #ffd369;
+  color: #333;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.reset:hover {
+  background: #ffb703;
+  transform: scale(1.05);
+}
+
+/* Winning highlight effect */
+.winner {
+  background: #90ee90 !important;
+  animation: pulse 0.8s infinite alternate;
+}
+
+@keyframes pulse {
+  from { transform: scale(1); }
+  to { transform: scale(1.1); }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .title {
+    font-size: 2rem;
+  }
+
+  .box {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 1.6rem;
+  }
+
+  .box {
+    width: 70px;
+    height: 70px;
+  }
+
+  .reset {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+}
